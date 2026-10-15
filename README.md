@@ -2,7 +2,7 @@
 
 # Harsh Shah
 
-### Product Engineer · Systems & AI
+### Software Product Engineer · 
 
 **I architect, build, deploy, and own software products end-to-end.**
 
